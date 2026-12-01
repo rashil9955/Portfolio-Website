@@ -383,6 +383,10 @@ function App() {
         Skip to content
       </a>
       <Page route={route} />
+      {/* Opens the standalone thesis PDF fixer (public/thesis-fixer.html); it shows its own privacy notice first. */}
+      <a className="z-button" href="/thesis-fixer" aria-label="Z: Thesis PDF accessibility fixer" title="Thesis PDF fixer">
+        Z
+      </a>
       <AnalyticsConsentBanner />
     </>
   );

@@ -748,6 +748,45 @@ button {
   text-underline-offset: 3px;
 }
 
+/* "Z" button, top right: opens the thesis PDF fixer. Sits under the consent banner (z-index 20) when both show. */
+
+.z-button {
+  position: fixed;
+  top: 16px;
+  right: 16px;
+  z-index: 19;
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  border: 1px solid var(--ink);
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-display);
+  font-size: 18px;
+  line-height: 1;
+  text-decoration: none;
+  transition: background-color 0.15s, color 0.15s, border-color 0.15s;
+}
+
+.z-button:hover,
+.z-button:focus-visible {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: var(--paper);
+}
+
+.z-button:focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: 3px;
+}
+
+@media print {
+  .z-button {
+    display: none;
+  }
+}
+
 /* Analytics consent */
 
 .consent-banner {
